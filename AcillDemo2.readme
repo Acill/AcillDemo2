@@ -2,7 +2,7 @@ Short:        Multi-scene HiRes 68000 Amiga demo with 3D models & MOD
 Author:       Paul R. Rezendes (Acill)
 Uploader:     info@acill.com
 Type:         demo/intro
-Version:      1.0
+Version:   1.0
 Architecture: m68k-amigaos >= 1.3.0
 Requires:     1MB RAM (1MB Chip or 512KB Chip + 512KB Fast), OCS/ECS/AGA
 
